@@ -1,0 +1,28 @@
+[project]
+name = "pocket-raven"
+version = "0.4.5"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.34,<1",
+  "cryptography>=44",
+  "qrcode>=8,<9",
+  "httpx>=0.28,<1",
+  "psutil>=6",
+  "keyring>=25",
+]
+
+[dependency-groups]
+android = [
+    "onnx==1.17.0",
+]
+dev = ["pytest>=8", "pyinstaller>=6.12", "ruff>=0.11"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends", "fastapi.Query"]

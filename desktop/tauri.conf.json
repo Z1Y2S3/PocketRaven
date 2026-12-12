@@ -1,0 +1,8 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName":"PocketRaven",
+  "version":"0.4.5",
+  "identifier":"cn.pocketraven.desktop",
+  "app":{"windows":[],"security":{"capabilities":[]}},
+  "bundle":{"active":false,"icon":["icons/icon.ico"]}
+}

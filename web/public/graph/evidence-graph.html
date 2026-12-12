@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知识图谱 · 口袋渡鸦</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#193151;font:14px "Microsoft YaHei UI",sans-serif;background:radial-gradient(ellipse,#fff,#f1f6ff);overflow:hidden}
+svg{display:block;width:100vw;height:100dvh;touch-action:none;cursor:grab}
+svg:active{cursor:grabbing}
+header,nav,aside,#pages{position:fixed;background:#fffffff5;border:1px solid #dde6f5;box-shadow:0 6px 25px #1f478410;border-radius:15px;display:flex;align-items:center;padding:6px;gap:4px}
+header{left:18px;top:16px;max-width:calc(100% - 36px)}
+input,button,select{font:inherit;color:inherit;border:0;background:transparent;padding:9px;min-width:0}
+select{max-width:166px;text-overflow:ellipsis}
+input{width:155px}
+button,select{cursor:pointer}
+button{white-space:nowrap}
+button:hover,button[aria-pressed="true"]{color:#2458df;background:#edf4ff;border-radius:9px}
+button:disabled{opacity:.45;cursor:default}
+#import,#open-source{color:#2458df}
+nav{right:18px;bottom:24px}
+nav button{font-size:18px;min-width:38px}
+aside{right:18px;top:80px;width:min(340px,92vw);max-height:62vh;display:block;overflow:auto;padding:20px;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+#close{float:right}
+#context{display:block;color:#657894;font-size:13px;line-height:36px}
+aside h3{margin:10px 0}
+p{white-space:pre-wrap;line-height:1.8}
+aside div button{display:block;text-align:left;color:#205ac9;white-space:normal;overflow-wrap:anywhere}
+footer{position:fixed;left:20px;bottom:32px;color:#556b8a;font-size:12px;pointer-events:none}
+#pages{left:50%;bottom:24px;transform:translateX(-50%);white-space:nowrap}
+.node{cursor:pointer;transition:opacity .18s}
+text{font-size:12px;paint-order:stroke;stroke:white;stroke-width:4px;fill:#304665}
+.node:hover text,.node:focus text{font-weight:bold}
+.node:hover circle,.node:focus circle{stroke:#99baff;stroke-width:5}
+line{stroke:#adc2e0;stroke-opacity:.72}
+@media(max-width:800px){
+  header{left:10px;top:8px;width:calc(100% - 20px);display:grid;grid-template-columns:minmax(0,1fr) 90px minmax(0,1fr)}
+  header input,header select{width:100%;max-width:none;padding:8px 4px}
+  #scene{grid-row:2;grid-column:1}
+  #kind{grid-row:2;grid-column:2}
+  #source{grid-row:2;grid-column:3}
+  aside{top:auto;bottom:8px;left:4%;max-height:41vh}
+  footer{bottom:10px;left:12px}
+  nav{right:8px;bottom:34px}
+  nav button,#pages button{font-size:15px;padding:7px 6px;min-width:30px}
+  #pages{left:8px;bottom:34px;transform:none;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.node{transition:none}}
+</style>
+<link rel="stylesheet" href="themes.css"><script src="theme.js"></script></head>
+<body class="graph-view">
+<svg aria-label="知识图谱"><g id="world"></g></svg>
+<header>
+  <input type="search" placeholder="搜索节点" aria-label="搜索节点">
+  <select id="scene" aria-label="场景"><option value="">全部场景</option></select>
+  <select id="kind" aria-label="类型"><option value="">全部类型</option><option value="note">资料</option><option value="turn">对话</option></select>
+  <select id="source" aria-label="聚焦资料或对话"><option value="">全部条目</option></select>
+  <button id="explicit" aria-pressed="false">仅双链</button>
+  <button id="import">导入</button>
+</header>
+<nav aria-label="视图"><button id="minus" aria-label="缩小">−</button><button id="reset">复位</button><button id="plus" aria-label="放大">＋</button></nav>
+<div id="pages" hidden><button id="prev" aria-label="上一页">‹</button><span></span><button id="next" aria-label="下一页">›</button></div>
+<footer role="status"></footer>
+<aside hidden><button id="close">关闭</button><small id="context"></small><h3></h3><button id="open-source">查看原文 ↗</button><div></div><p></p></aside>
+<script src="d3.min.js"></script>
+<script src="graph-data.js"></script>
+<script src="network.js"></script>
+</body>
+</html>

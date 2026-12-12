@@ -1,0 +1,29 @@
+[
+  {
+    "id": "day",
+    "name": "朝阳",
+    "style": "清亮男声",
+    "speaker": 89,
+    "speed": 1,
+    "pitch": 1,
+    "sample": "我在呢。周末去北山街走走，怎么样？"
+  },
+  {
+    "id": "night",
+    "name": "晚岚",
+    "style": "温柔女声",
+    "speaker": 16,
+    "speed": 1,
+    "pitch": 1,
+    "sample": "我在。别着急，我们把这件事慢慢说清楚。"
+  },
+  {
+    "id": "tide",
+    "name": "泊舟",
+    "style": "沉稳男声",
+    "speaker": 92,
+    "speed": 1,
+    "pitch": 1,
+    "sample": "我在听。翻开上一条手记，我们接着往下聊。"
+  }
+]

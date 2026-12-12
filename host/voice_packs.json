@@ -1,0 +1,49 @@
+[
+  {
+    "id": "chaowen",
+    "name": "超文",
+    "style": "Piper · 普通话男声",
+    "folder": "vits-piper-zh_CN-chaowen-medium",
+    "model": "zh_CN-chaowen-medium.onnx",
+    "rules": [
+      "phone.fst",
+      "date.fst",
+      "number.fst"
+    ],
+    "sample": "official.mp3",
+    "sha256": "1b69bdcf10bb6331c7f8a7591940febeb175c6bb86caa3802d96531f8e4ad211",
+    "audio": "https://k2-fsa.github.io/sherpa/onnx/tts/all/piper/mp3/zh_CN/vits-piper-zh_CN-chaowen-medium/0.mp3",
+    "audio_sha256": "c52cb31ba0b5b010fadca0d2ea69e3a64eed8528f3416b6cd043636a37eb748d"
+  },
+  {
+    "id": "xiao_ya",
+    "name": "小雅",
+    "style": "Piper · 普通话女声",
+    "folder": "vits-piper-zh_CN-xiao_ya-medium",
+    "model": "zh_CN-xiao_ya-medium.onnx",
+    "rules": [
+      "phone.fst",
+      "date.fst",
+      "number.fst"
+    ],
+    "sample": "official.mp3",
+    "sha256": "9396a3dffbb95b037acaa18094500f58d0db9a7c4f2689554e2539717cf0db65",
+    "audio": "https://k2-fsa.github.io/sherpa/onnx/tts/all/piper/mp3/zh_CN/vits-piper-zh_CN-xiao_ya-medium/0.mp3",
+    "audio_sha256": "d7cb9fb5ddaeb22832b23eac45d6cdbfe9651b2655f1ec18d83400b911149627"
+  },
+  {
+    "id": "melo",
+    "name": "MeloTTS",
+    "style": "MyShell · 中英混读女声",
+    "folder": "vits-melo-tts-zh_en",
+    "model": "model.onnx",
+    "rules": [
+      "date.fst",
+      "number.fst"
+    ],
+    "sample": "official.wav",
+    "sha256": "e58351ed7149f290a54534538badd4077cdbe6fddc964b24d0bee870415d1514",
+    "audio": "https://k2-fsa.github.io/sherpa/_static/vits-melo-tts/zh-en-1.wav",
+    "audio_sha256": "6caaaeaadb056d229e233ec9371f1696be3060122bd8c840746879dc09a2e074"
+  }
+]
